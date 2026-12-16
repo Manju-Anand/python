@@ -56,7 +56,7 @@
 #     print("No discount")
 #     print("Amount to pay :", totamt)
 
-# Shopping Discount === task on 16/12
+# Shopping Discount === task on 16/12 ==first task
 samount=int(input("Enter shopping Amount : "))
 if samount>3000:
     mcard=input("Domyou have a membership card? Yes or No  ")
@@ -75,7 +75,7 @@ else:
     print("No discount")
     print("Amount to pay :", samount)
 
-# driving license eligibility
+# driving license eligibility  2nd task
 age=int(input("Enter Your Age : "))
 if age>=18:
     chk=input("Have you completed the Driving test? Yes or No  ")
